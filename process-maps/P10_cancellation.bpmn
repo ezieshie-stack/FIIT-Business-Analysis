@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="Definitions_P10_cancellation" targetNamespace="http://fiitco.ca/bpmn">
+  <bpmn:collaboration id="Collab_1">
+    <bpmn:participant id="Pool_1" name="P10 - Class Cancellation and Sub Coverage (To-Be)" processRef="Process_1"/>
+  </bpmn:collaboration>
+  <bpmn:process id="Process_1" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_1">
+      <bpmn:lane id="Lane_0" name="Original Instructor">
+        <bpmn:flowNodeRef>s</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>unavail</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>e_cover</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_1" name="Staff Portal">
+        <bpmn:flowNodeRef>flag</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>notify</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>g1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>reassign</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_2" name="Admin">
+        <bpmn:flowNodeRef>outreach</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>g2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>cancel</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>e_cancel</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_3" name="Sub Instructor">
+        <bpmn:flowNodeRef>volunteer</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="s" name="Cannot teach class"/>
+    <bpmn:task id="unavail" name="Mark unavailable for the slot"/>
+    <bpmn:endEvent id="e_cover" name="Class covered, members notified"/>
+    <bpmn:task id="flag" name="Flag class as needs cover"/>
+    <bpmn:task id="notify" name="Notify available instructors"/>
+    <bpmn:intermediateCatchEvent id="t1" name="Wait up to 1 hour">
+      <bpmn:timerEventDefinition id="t1_tmr"/>
+    </bpmn:intermediateCatchEvent>
+    <bpmn:exclusiveGateway id="g1" name="Volunteer claimed?"/>
+    <bpmn:task id="reassign" name="Reassign and notify members"/>
+    <bpmn:subProcess id="outreach" name="Manual outreach (15-30 min)"/>
+    <bpmn:exclusiveGateway id="g2" name="Cover found?"/>
+    <bpmn:task id="cancel" name="Cancel class and notify members"/>
+    <bpmn:endEvent id="e_cancel" name="Class canceled"/>
+    <bpmn:task id="volunteer" name="Volunteer to cover the slot"/>
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="s" targetRef="unavail"/>
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="unavail" targetRef="flag"/>
+    <bpmn:sequenceFlow id="Flow_3" sourceRef="flag" targetRef="notify"/>
+    <bpmn:sequenceFlow id="Flow_4" sourceRef="notify" targetRef="t1"/>
+    <bpmn:sequenceFlow id="Flow_5" sourceRef="notify" targetRef="volunteer" name="open offer to subs"/>
+    <bpmn:sequenceFlow id="Flow_6" sourceRef="volunteer" targetRef="g1"/>
+    <bpmn:sequenceFlow id="Flow_7" sourceRef="t1" targetRef="g1"/>
+    <bpmn:sequenceFlow id="Flow_8" sourceRef="g1" targetRef="reassign" name="yes"/>
+    <bpmn:sequenceFlow id="Flow_9" sourceRef="g1" targetRef="outreach" name="no, escalate"/>
+    <bpmn:sequenceFlow id="Flow_10" sourceRef="outreach" targetRef="g2"/>
+    <bpmn:sequenceFlow id="Flow_11" sourceRef="g2" targetRef="reassign" name="yes"/>
+    <bpmn:sequenceFlow id="Flow_12" sourceRef="g2" targetRef="cancel" name="no"/>
+    <bpmn:sequenceFlow id="Flow_13" sourceRef="reassign" targetRef="e_cover"/>
+    <bpmn:sequenceFlow id="Flow_14" sourceRef="cancel" targetRef="e_cancel"/>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collab_1">
+      <bpmndi:BPMNShape id="Pool_1_di" bpmnElement="Pool_1" isHorizontal="true">
+        <dc:Bounds x="160" y="80" width="1790" height="512"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_0_di" bpmnElement="Lane_0" isHorizontal="true">
+        <dc:Bounds x="190" y="80" width="1760" height="128"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_1_di" bpmnElement="Lane_1" isHorizontal="true">
+        <dc:Bounds x="190" y="208" width="1760" height="128"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_2_di" bpmnElement="Lane_2" isHorizontal="true">
+        <dc:Bounds x="190" y="336" width="1760" height="128"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_3_di" bpmnElement="Lane_3" isHorizontal="true">
+        <dc:Bounds x="190" y="464" width="1760" height="128"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="s_di" bpmnElement="s">
+        <dc:Bounds x="260" y="126" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="unavail_di" bpmnElement="unavail">
+        <dc:Bounds x="404" y="104" width="100" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e_cover_di" bpmnElement="e_cover">
+        <dc:Bounds x="1844" y="126" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="flag_di" bpmnElement="flag">
+        <dc:Bounds x="580" y="232" width="100" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="notify_di" bpmnElement="notify">
+        <dc:Bounds x="756" y="232" width="100" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="t1_di" bpmnElement="t1">
+        <dc:Bounds x="964" y="254" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="g1_di" bpmnElement="g1">
+        <dc:Bounds x="1133" y="247" width="50" height="50"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="reassign_di" bpmnElement="reassign">
+        <dc:Bounds x="1636" y="232" width="100" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="outreach_di" bpmnElement="outreach" isExpanded="false">
+        <dc:Bounds x="1284" y="360" width="100" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="g2_di" bpmnElement="g2">
+        <dc:Bounds x="1485" y="375" width="50" height="50"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="cancel_di" bpmnElement="cancel">
+        <dc:Bounds x="1636" y="360" width="100" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e_cancel_di" bpmnElement="e_cancel">
+        <dc:Bounds x="1844" y="382" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="volunteer_di" bpmnElement="volunteer">
+        <dc:Bounds x="932" y="488" width="100" height="80"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_1_di" bpmnElement="Flow_1">
+        <di:waypoint x="296" y="144"/>
+        <di:waypoint x="404" y="144"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_2_di" bpmnElement="Flow_2">
+        <di:waypoint x="504" y="144"/>
+        <di:waypoint x="580" y="272"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_3_di" bpmnElement="Flow_3">
+        <di:waypoint x="680" y="272"/>
+        <di:waypoint x="756" y="272"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_4_di" bpmnElement="Flow_4">
+        <di:waypoint x="856" y="272"/>
+        <di:waypoint x="964" y="272"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_5_di" bpmnElement="Flow_5">
+        <di:waypoint x="856" y="272"/>
+        <di:waypoint x="932" y="528"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_6_di" bpmnElement="Flow_6">
+        <di:waypoint x="1032" y="528"/>
+        <di:waypoint x="1133" y="272"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_7_di" bpmnElement="Flow_7">
+        <di:waypoint x="1000" y="272"/>
+        <di:waypoint x="1133" y="272"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_8_di" bpmnElement="Flow_8">
+        <di:waypoint x="1183" y="272"/>
+        <di:waypoint x="1636" y="272"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_9_di" bpmnElement="Flow_9">
+        <di:waypoint x="1183" y="272"/>
+        <di:waypoint x="1284" y="400"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_10_di" bpmnElement="Flow_10">
+        <di:waypoint x="1384" y="400"/>
+        <di:waypoint x="1485" y="400"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_11_di" bpmnElement="Flow_11">
+        <di:waypoint x="1535" y="400"/>
+        <di:waypoint x="1636" y="272"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_12_di" bpmnElement="Flow_12">
+        <di:waypoint x="1535" y="400"/>
+        <di:waypoint x="1636" y="400"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_13_di" bpmnElement="Flow_13">
+        <di:waypoint x="1736" y="272"/>
+        <di:waypoint x="1844" y="144"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_14_di" bpmnElement="Flow_14">
+        <di:waypoint x="1736" y="400"/>
+        <di:waypoint x="1844" y="400"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

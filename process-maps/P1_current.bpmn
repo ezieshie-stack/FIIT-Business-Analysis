@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="Definitions_P1_current" targetNamespace="http://fiitco.ca/bpmn" exporter="Camunda Modeler" exporterVersion="5.46.1">
+  <bpmn:collaboration id="Collab_1">
+    <bpmn:participant id="Pool_1" name="P1 - Class Scheduling (As-Is, current state)" processRef="Process_1" />
+  </bpmn:collaboration>
+  <bpmn:process id="Process_1" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_1">
+      <bpmn:lane id="Lane_0" name="Studio Manager">
+        <bpmn:flowNodeRef>s</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>draft</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>shot</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>g1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>redraft</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>publish</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>e</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_1" name="Instructor">
+        <bpmn:flowNodeRef>decide</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_2" name="Google Calendar">
+        <bpmn:flowNodeRef>gcal</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_3" name="MindBody">
+        <bpmn:flowNodeRef>mb</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="s" name="Class slot needed" />
+    <bpmn:task id="draft" name="Draft slot in Google Calendar" />
+    <bpmn:task id="shot" name="Take screenshot">
+      <bpmn:outgoing>Flow_02hmydc</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="g1" name="Instructor accepts?" />
+    <bpmn:task id="redraft" name="Redraft slot" />
+    <bpmn:task id="publish" name="Publish in MindBody" />
+    <bpmn:endEvent id="e" name="Scheduled (in MindBody)" />
+    <bpmn:task id="decide" name="Decide: accept / decline">
+      <bpmn:incoming>Flow_02hmydc</bpmn:incoming>
+    </bpmn:task>
+    <bpmn:task id="gcal" name="Holds the working draft" />
+    <bpmn:task id="mb" name="Becomes live data" />
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="s" targetRef="draft" />
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="draft" targetRef="shot" />
+    <bpmn:sequenceFlow id="Flow_5" name="yes" sourceRef="g1" targetRef="publish" />
+    <bpmn:sequenceFlow id="Flow_6" name="no" sourceRef="g1" targetRef="redraft" />
+    <bpmn:sequenceFlow id="Flow_8" sourceRef="draft" targetRef="gcal" />
+    <bpmn:sequenceFlow id="Flow_9" sourceRef="publish" targetRef="mb" />
+    <bpmn:sequenceFlow id="Flow_10" sourceRef="publish" targetRef="e" />
+    <bpmn:sequenceFlow id="Flow_02hmydc" sourceRef="shot" targetRef="decide" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collab_1">
+      <bpmndi:BPMNShape id="Pool_1_di" bpmnElement="Pool_1" isHorizontal="true">
+        <dc:Bounds x="160" y="80" width="1262" height="512" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_3_di" bpmnElement="Lane_3" isHorizontal="true">
+        <dc:Bounds x="190" y="464" width="1232" height="128" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_2_di" bpmnElement="Lane_2" isHorizontal="true">
+        <dc:Bounds x="190" y="336" width="1232" height="128" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_1_di" bpmnElement="Lane_1" isHorizontal="true">
+        <dc:Bounds x="190" y="208" width="1232" height="128" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_0_di" bpmnElement="Lane_0" isHorizontal="true">
+        <dc:Bounds x="190" y="80" width="1232" height="128" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="s_di" bpmnElement="s">
+        <dc:Bounds x="260" y="126" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="draft_di" bpmnElement="draft">
+        <dc:Bounds x="404" y="104" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shot_di" bpmnElement="shot">
+        <dc:Bounds x="580" y="104" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="g1_di" bpmnElement="g1" isMarkerVisible="true">
+        <dc:Bounds x="957" y="119" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="redraft_di" bpmnElement="redraft">
+        <dc:Bounds x="756" y="104" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="publish_di" bpmnElement="publish">
+        <dc:Bounds x="1108" y="104" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="e_di" bpmnElement="e">
+        <dc:Bounds x="1316" y="126" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="decide_di" bpmnElement="decide">
+        <dc:Bounds x="756" y="232" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="gcal_di" bpmnElement="gcal">
+        <dc:Bounds x="404" y="360" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="mb_di" bpmnElement="mb">
+        <dc:Bounds x="1108" y="488" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_1_di" bpmnElement="Flow_1">
+        <di:waypoint x="296" y="144" />
+        <di:waypoint x="404" y="144" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_2_di" bpmnElement="Flow_2">
+        <di:waypoint x="504" y="144" />
+        <di:waypoint x="580" y="144" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_5_di" bpmnElement="Flow_5">
+        <di:waypoint x="1007" y="144" />
+        <di:waypoint x="1108" y="144" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_6_di" bpmnElement="Flow_6">
+        <di:waypoint x="957" y="144" />
+        <di:waypoint x="856" y="144" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_8_di" bpmnElement="Flow_8">
+        <di:waypoint x="454" y="184" />
+        <di:waypoint x="454" y="360" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_9_di" bpmnElement="Flow_9">
+        <di:waypoint x="1158" y="184" />
+        <di:waypoint x="1158" y="488" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_10_di" bpmnElement="Flow_10">
+        <di:waypoint x="1208" y="144" />
+        <di:waypoint x="1316" y="144" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_02hmydc_di" bpmnElement="Flow_02hmydc">
+        <di:waypoint x="680" y="144" />
+        <di:waypoint x="718" y="144" />
+        <di:waypoint x="718" y="250" />
+        <di:waypoint x="756" y="250" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
