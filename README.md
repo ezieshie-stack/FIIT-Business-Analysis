@@ -24,7 +24,7 @@ sponsor. The project grew as we learned, and I managed each change through a wri
 | Date | What changed | Raised by |
 |---|---|---|
 | March | Tested the existing website: 8 defects, 13 recommendations, 82% navigation health | Original scope |
-| March 26 | Staff portal data model grew from 6 to 16 entities, built around one master library so data stays clean as it grows | Program coordinator |
+| March 26 | Staff portal data model grew from 6 to 12+ entities (16 by handover), built around one master library so data stays clean as it grows | Program coordinator |
 | April 9 | Staff portal deployed to production | Original scope |
 | April 9 | Full customer website rebuild added, because our testing showed the old site was not worth patching | Sponsor, after our demo |
 | April 15 | Customer website deployed, 10 days ahead of schedule | |
