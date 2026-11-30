@@ -65,7 +65,7 @@ flowchart LR
 I designed and led delivery of FIIT's staff portal and customer website, acting as product owner: I set priorities and
 decided what went into each release. I ran elicitation and sponsor briefings, and defined the data model (16 entities),
 user roles and permissions, and the integration approach with MindBody. I wrote the requirements and documentation set and
-ran UAT to sign-off. As platform administrator I set up and manage the hosting, database and code accounts, and I still
+led UAT acceptance and signed off. As platform administrator I set up and manage the hosting, database and code accounts, and I still
 support the system after handover. I led a six-person co-op team in an agile setup where scope changed week to week.
 
 ## Methods used
