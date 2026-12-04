@@ -2,15 +2,15 @@
 id: BA-08
 title: Data Model & ERD Reference
 project: FIIT Co. Operational Transformation Initiative
-client: FIIT Co. Boxing & Fitness Studio — Leslieville, Toronto
+client: FIIT Co. Boxing & Fitness Studio, Leslieville, Toronto
 sponsor: Studio Manager, FIIT Co.
-prepared_by: David Ezieshi — Business Analyst
+prepared_by: David Ezieshi, Business Analyst
 version_date: v1.0 · April 14, 2026
 ---
 
 ## PURPOSE
 
-This document is the authoritative reference for the Class Management Tool's data model. It exists so that every future conversation about the tool — new features, integrations, reporting, migration — begins from the same shared picture. The BA maintains it alongside the requirements documentation and updates it whenever a schema change is agreed with the development partner.
+This document is the authoritative reference for the Class Management Tool's data model. It exists so that every future conversation about the tool (new features, integrations, reporting, migration) begins from the same shared picture. The BA maintains it alongside the requirements documentation and updates it whenever a schema change is agreed with the development partner.
 
 The model is implemented in Convex, a real-time document database. References between entities are modelled as typed ID fields rather than foreign keys in the relational sense, but the logical relationships described here hold regardless of the physical store.
 
@@ -21,7 +21,7 @@ The model is implemented in Convex, a real-time document database. References be
 | 1 | users | Every account with access to the tool. |
 | 2 | profiles | Personal and contact details, split from auth. |
 | 3 | roles | Role definitions (Admin, Instructor) and scopes. |
-| 4 | members | Studio members — people who take classes. |
+| 4 | members | Studio members: people who take classes. |
 | 5 | memberships | Active member plans, status, and expiry. |
 | 6 | instructors | Instructor-specific fields layered on a user. |
 | 7 | locations | Physical studio locations (prepped for expansion). |
@@ -76,11 +76,11 @@ Role definitions and scopes, one row per role. Currently two rows: Admin and Ins
 | _id | ID | Primary key. |
 | code | string | Lowercase machine code (e.g. admin). |
 | label | string | Human label shown in the UI. |
-| scopes | string[] | Array of permission strings — see RBAC matrix. |
+| scopes | string[] | Array of permission strings: see RBAC matrix. |
 
 #### 3.4 members
 
-Studio members — the people who take classes. Created on first booking; may or may not have a tool user account.
+Studio members: the people who take classes. Created on first booking; may or may not have a tool user account.
 
 | **Field** | **Type** | **Notes** |
 |---|---|---|
@@ -104,7 +104,7 @@ Active member plans with status and expiry. A member can have at most one active
 | status | enum | active \| paused \| cancelled \| expired. |
 | started_at | datetime | When the plan began. |
 | ends_at | datetime | Null for ongoing plans. |
-| source | enum | manual \| mindbody — sync origin. |
+| source | enum | manual \| mindbody: sync origin. |
 
 #### 3.6 instructors
 
@@ -168,7 +168,7 @@ A member reserving a spot in a class. At most one booking per member per class.
 | _id | ID | Primary key. |
 | class_id | ID → classes | Target class. |
 | member_id | ID → members | Booking member. |
-| source | enum | tool \| mindbody — created where. |
+| source | enum | tool \| mindbody: created where. |
 | booked_at | datetime | Timestamp of booking creation. |
 | status | enum | confirmed \| waitlist \| cancelled. |
 
@@ -272,7 +272,7 @@ The core graph of the data model is best read as three clusters: an identity clu
 
 ## CHANGE CONTROL
 
-Every schema change — new entity, new field, removed field, relationship change — is proposed by the BA or the development partner, reviewed in the fortnightly working session, and versioned in this document with a short rationale.
+Every schema change (new entity, new field, removed field, relationship change) is proposed by the BA or the development partner, reviewed in the fortnightly working session, and versioned in this document with a short rationale.
 
 ---
 

@@ -2,9 +2,9 @@
 id: BA-06
 title: RAID Log
 project: FIIT Co. Operational Transformation Initiative
-client: FIIT Co. Boxing & Fitness Studio — Leslieville, Toronto
+client: FIIT Co. Boxing & Fitness Studio, Leslieville, Toronto
 sponsor: Studio Manager, FIIT Co.
-prepared_by: David Ezieshi — Business Analyst
+prepared_by: David Ezieshi, Business Analyst
 version_date: v1.0 · April 14, 2026
 ---
 

@@ -1,10 +1,10 @@
 ---
 id: BA-14
-title: Class Management Tool — User Manual
+title: Class Management Tool, User Manual
 project: FIIT Co. Operational Transformation Initiative
-client: FIIT Co. Boxing & Fitness Studio — Leslieville, Toronto
+client: FIIT Co. Boxing & Fitness Studio, Leslieville, Toronto
 sponsor: Studio Manager, FIIT Co.
-prepared_by: David Ezieshi — Business Analyst
+prepared_by: David Ezieshi, Business Analyst
 version_date: v1.0 · April 14, 2026
 ---
 
@@ -12,7 +12,7 @@ version_date: v1.0 · April 14, 2026
 
 This manual is organised by role and then by task. If you are an Admin, start with Section 3; every routine responsibility you have is listed there. If you are an Instructor, start with Section 4. Section 2 covers sign-in, which everyone needs. Section 5 covers common problems, and Section 6 points you at support when the manual falls short.
 
-Every task is written as a numbered list. The words 'tap' and 'click' are used interchangeably — the tool works the same way on phone and desktop.
+Every task is written as a numbered list. The words 'tap' and 'click' are used interchangeably: the tool works the same way on phone and desktop.
 
 ## GETTING STARTED
 
@@ -149,7 +149,7 @@ When you sign in, your dashboard shows the three things you need most often: tod
 2. Tap 'Start attendance'. The member list opens.
 3. Tap each member as they arrive to cycle their status: Unmarked → Present → No Show → Late.
 4. Add an optional note for a late arrival by long-pressing their name.
-5. You do not need to tap 'Save' — every tap is saved immediately.
+5. You do not need to tap 'Save': every tap is saved immediately.
 
 #### 4.3.2 Revert a Mistaken Mark
 
@@ -177,14 +177,14 @@ When you sign in, your dashboard shows the three things you need most often: tod
 | **Problem** | **What to try** |
 |---|---|
 | Invitation email has not arrived. | Check spam; confirm with Admin that the email is spelled correctly; ask Admin to re-send. |
-| Sign-in fails with 'invalid credentials'. | Use the 'Forgot password?' link. If that fails, contact Admin — your account may be deactivated. |
+| Sign-in fails with 'invalid credentials'. | Use the 'Forgot password?' link. If that fails, contact Admin: your account may be deactivated. |
 | A class you expected to see is missing. | Make sure you are on 'My classes' and the correct week; if still missing, ask Admin to check the class assignment. |
 | Attendance mark will not save. | Confirm your device has a network connection. The tool queues marks but needs to reach the server to persist them. |
-| The page will not load in Safari. | Pull down to reload. If it still fails, try Chrome or a private window — a stale edge cache can occasionally catch Safari. |
+| The page will not load in Safari. | Pull down to reload. If it still fails, try Chrome or a private window: a stale edge cache can occasionally catch Safari. |
 
 ## GETTING HELP
 
-If the manual does not answer your question, contact the Studio Manager directly. For technical issues that the Studio Manager cannot resolve, the Studio Manager will escalate to the BA and development partner. Every issue you report — no matter how small — is welcome and contributes to making the tool better for the whole team.
+If the manual does not answer your question, contact the Studio Manager directly. For technical issues that the Studio Manager cannot resolve, the Studio Manager will escalate to the BA and development partner. Every issue you report (no matter how small) is welcome and contributes to making the tool better for the whole team.
 
 ## VERSION HISTORY
 

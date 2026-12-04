@@ -2,9 +2,9 @@
 id: BA-02
 title: Stakeholder Register & RACI Matrix
 project: FIIT Co. Operational Transformation Initiative
-client: FIIT Co. Boxing & Fitness Studio — Leslieville, Toronto
+client: FIIT Co. Boxing & Fitness Studio, Leslieville, Toronto
 sponsor: Studio Manager, FIIT Co.
-prepared_by: David Ezieshi — Business Analyst
+prepared_by: David Ezieshi, Business Analyst
 version_date: v1.0 · April 14, 2026
 ---
 
@@ -21,8 +21,8 @@ Eight stakeholders have been formally identified. Roles, responsibilities, and c
 | **ID** | **Stakeholder** | **Role & Interest** |
 |---|---|---|
 | S1 | Studio Manager, FIIT Co. | Project Sponsor. Owns operational outcomes, approves scope changes, signs off deliverables, and holds the relationship with the BA day-to-day. |
-| S2 | Owner — Founder & Head Coach | Executive Owner. Brand voice, training philosophy, and any decision touching member experience. Guardian of the 'three pillars' positioning. |
-| S3 | David Ezieshi — Business Analyst Lead | BA for the engagement. Owns discovery, requirements, documentation, vendor analysis, UAT governance, and stakeholder communication across all four workstreams. |
+| S2 | Owner, Founder & Head Coach | Executive Owner. Brand voice, training philosophy, and any decision touching member experience. Guardian of the 'three pillars' positioning. |
+| S3 | David Ezieshi, Business Analyst Lead | BA for the engagement. Owns discovery, requirements, documentation, vendor analysis, UAT governance, and stakeholder communication across all four workstreams. |
 | S4 | Development & Design Partner | Full-stack developer and web designer for the engagement. Delivers the Class Management Tool, the customer-facing website, and all UI/UX work from the BA's requirements. |
 | S5 | FIIT Co. Instructor Team (~12 trainers) | End users of the Class Management Tool. Feed the exercise library, review lesson plan flows, and run team UAT. |
 | S6 | FIIT Co. Members & Community | End users of the customer-facing website, referral and guest-pass flows, and any downstream client tracking platform. |
@@ -55,9 +55,9 @@ Engagement is intentionally right-sized. Tight timelines and a small sponsor tea
 | S7 Co-op Coordinator | Milestone updates | Submission portal + email | Academic credit, co-op learning outcome evidence. |
 | S8 Vendors | As needed | Vendor documentation + support | Confirm pricing, API capabilities, and rate limits. |
 
-## RACI MATRIX — DELIVERABLES × STAKEHOLDERS
+## RACI MATRIX: DELIVERABLES × STAKEHOLDERS
 
-R = Responsible (does the work). A = Accountable (answers for the result — only ever one). C = Consulted (provides input before the work is done). I = Informed (kept up to date after the work is done). Deliverables are listed in rough chronological order across all four workstreams.
+R = Responsible (does the work). A = Accountable (answers for the result; there is only ever one). C = Consulted (provides input before the work is done). I = Informed (kept up to date after the work is done). Deliverables are listed in rough chronological order across all four workstreams.
 
 | **Deliverable** | **S1 Studio Manager** | **S2 Owner** | **S3 BA** | **S4 Dev Partner** | **S5 Trainers** | **S7 Co-op** |
 |---|---|---|---|---|---|---|
@@ -65,12 +65,12 @@ R = Responsible (does the work). A = Accountable (answers for the result — onl
 | Stakeholder Register & RACI | C | I | A/R | C | I | I |
 | UAT of current website (Scope 1) | A | C | R | C | I | I |
 | Business Requirements Document | A | C | R | C | C | I |
-| Class Management Tool — requirements | A | C | R | C | C | I |
-| Class Management Tool — build | I | I | A | R | I | I |
-| Class Management Tool — team UAT | A | I | R | C | R | I |
+| Class Management Tool: requirements | A | C | R | C | C | I |
+| Class Management Tool: build | I | I | A | R | I | I |
+| Class Management Tool: team UAT | A | I | R | C | R | I |
 | Client Tracking vendor comparison | A | C | R | I | I | I |
-| Customer website — requirements & IA | A | C | R | C | I | I |
-| Customer website — build & design | I | C | A | R | I | I |
+| Customer website: requirements & IA | A | C | R | C | I | I |
+| Customer website: build & design | I | C | A | R | I | I |
 | Referral system design | A | C | R | C | I | I |
 | Guest pass system design | A | C | R | C | I | I |
 | Portfolio documentation set | I | I | A/R | I | I | C |
@@ -86,7 +86,7 @@ R = Responsible (does the work). A = Accountable (answers for the result — onl
 
 ## CHANGE CONTROL
 
-Changes to this register — new stakeholders, removed stakeholders, or a material change in influence or engagement approach — are logged by the BA in the change log maintained alongside the RAID log and referenced from the next weekly status report. The register is re-reviewed in full at the start of each workstream.
+Changes to this register (new stakeholders, removed stakeholders, or a material change in influence or engagement approach) are logged by the BA in the change log maintained alongside the RAID log and referenced from the next weekly status report. The register is re-reviewed in full at the start of each workstream.
 
 ---
 

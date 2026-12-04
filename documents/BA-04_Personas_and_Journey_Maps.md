@@ -2,9 +2,9 @@
 id: BA-04
 title: User Personas & Journey Maps
 project: FIIT Co. Operational Transformation Initiative
-client: FIIT Co. Boxing & Fitness Studio — Leslieville, Toronto
+client: FIIT Co. Boxing & Fitness Studio, Leslieville, Toronto
 sponsor: Studio Manager, FIIT Co.
-prepared_by: David Ezieshi — Business Analyst
+prepared_by: David Ezieshi, Business Analyst
 version_date: v1.0 · April 14, 2026
 ---
 
@@ -16,9 +16,9 @@ Five personas and four journey maps are included. Personas are composites drawn 
 
 ## PERSONAS
 
-### 2.1 Studio Manager — Owner-Operator
+### 2.1 Studio Manager: Owner-Operator
 
-| **ARDEN — THE OWNER-OPERATOR**<br>*Runs the studio day-to-day; needs a master record she can trust.* |  |
+| **ARDEN: THE OWNER-OPERATOR**<br>*Runs the studio day-to-day; needs a master record she can trust.* |  |
 |---|---|
 | **ROLE** | Gym Manager and Project Sponsor. Primary operational owner for everything inside the four walls of FIIT Co. |
 | **CONTEXT** | Manages a twelve-trainer roster, oversees member communications, coordinates the class schedule, and handles the studio's day-to-day operations in-between member-facing work. |
@@ -27,9 +27,9 @@ Five personas and four journey maps are included. Personas are composites drawn 
 | **HOW WE SUPPORT THEM** | Give the Studio Manager the Class Management Tool as her operational home, structured written updates between working sessions, and clear decision confirmations inside 24 hours. |
 | **PRIMARY TOUCHPOINTS** | Class Management Tool, written status reports, Google Meet working sessions, email. |
 
-### 2.2 Owner — Head Coach & Founder
+### 2.2 Owner: Head Coach & Founder
 
-| **JASON — THE HEAD COACH & FOUNDER**<br>*Owns the brand voice and the training philosophy.* |  |
+| **JASON: THE HEAD COACH & FOUNDER**<br>*Owns the brand voice and the training philosophy.* |  |
 |---|---|
 | **ROLE** | Founder of FIIT Co. and Executive Owner. Former Canadian Super Middleweight Kickboxing Champion with 37+ years of combat training. |
 | **CONTEXT** | Teaches classes on the floor, represents the FIIT brand, and sets the cultural tone of the studio. Decision authority on any member-facing change. |
@@ -38,9 +38,9 @@ Five personas and four journey maps are included. Personas are composites drawn 
 | **HOW WE SUPPORT THEM** | Give the Owner a brand-aligned website and training standards baked into lesson plan templates. Keep him out of day-to-day operational minutiae. |
 | **PRIMARY TOUCHPOINTS** | Customer-facing website, lesson plan templates, occasional brand reviews. |
 
-### 2.3 Maya — The Instructor
+### 2.3 Maya: The Instructor
 
-| **MAYA — THE INSTRUCTOR**<br>*Teaches four to eight classes a week and builds her own plans.* |  |
+| **MAYA: THE INSTRUCTOR**<br>*Teaches four to eight classes a week and builds her own plans.* |  |
 |---|---|
 | **ROLE** | Instructor on the FIIT Co. roster. Teaches a mix of boxing, kickboxing, HIIT, and conditioning classes. |
 | **CONTEXT** | Arrives fifteen minutes before class, checks her lesson plan on her phone from the studio floor, pulls equipment, greets members, and runs the session. |
@@ -49,9 +49,9 @@ Five personas and four journey maps are included. Personas are composites drawn 
 | **HOW WE SUPPORT THEM** | A mobile-first Class Management Tool, personal lesson plan ownership, and a delivery log that can be updated with one hand between rounds. |
 | **PRIMARY TOUCHPOINTS** | Class Management Tool (mobile), exercise library, delivery log. |
 
-### 2.4 Heather — The Returning Member
+### 2.4 Heather: The Returning Member
 
-| **HEATHER — THE RETURNING MEMBER**<br>*Three-days-a-week member; considers FIIT her second home.* |  |
+| **HEATHER: THE RETURNING MEMBER**<br>*Three-days-a-week member; considers FIIT her second home.* |  |
 |---|---|
 | **ROLE** | Long-term member of the studio. Books classes in advance, attends regularly, and brings friends. |
 | **CONTEXT** | Works full-time; fits training into her week around work and family obligations. Expects booking, schedule, and trainer information to be accurate and up to date. |
@@ -60,9 +60,9 @@ Five personas and four journey maps are included. Personas are composites drawn 
 | **HOW WE SUPPORT THEM** | A trustworthy customer-facing website with accurate schedule, trainer, and programme information; a smooth referral flow; a guest pass mechanism that front-desk staff can see in real time. |
 | **PRIMARY TOUCHPOINTS** | Customer website, MindBody booking flow, referral flow, guest pass flow, in-studio front desk. |
 
-### 2.5 Sam — The Prospective Member
+### 2.5 Sam: The Prospective Member
 
-| **SAM — THE PROSPECTIVE MEMBER**<br>*First-timer considering FIIT after a friend's recommendation.* |  |
+| **SAM: THE PROSPECTIVE MEMBER**<br>*First-timer considering FIIT after a friend's recommendation.* |  |
 |---|---|
 | **ROLE** | Prospective member. No combat sports or fitness history. |
 | **CONTEXT** | Heard about FIIT from a friend; lands on the website looking for reassurance before booking a trial class. Sensitive to gym culture signals and intimidated by 'real fighter' branding. |
@@ -75,7 +75,7 @@ Five personas and four journey maps are included. Personas are composites drawn 
 
 Each journey walks the persona through the sequence of moments they experience when they interact with FIIT Co.'s systems. What they do, what they think, where they get stuck, and what this engagement delivers to meet them in that moment.
 
-### 3.1 Sam's Journey — Prospect to First Class
+### 3.1 Sam's Journey: Prospect to First Class
 
 | **Stage** | **What They Do** | **What They Think / Feel** | **Pain Point** | **Our Response** |
 |---|---|---|---|---|
@@ -85,7 +85,7 @@ Each journey walks the persona through the sequence of moments they experience w
 | Attend | Arrives at the studio, checks in, takes their first class. | Nervous; needs a warm welcome and a clear first-timer briefing. | Any inconsistency between the website's promise and the studio experience. | Studio experience is the brand's strength; the website simply needs to match it. |
 | Convert | Decides whether to buy a class pack or membership. | Feels welcome; ready to commit if onboarding is easy. | Unclear pricing or confusing pass options. | Website presents the full pricing catalogue and the MindBody purchase flow is one click away. |
 
-### 3.2 Heather's Journey — Booking the Week and Bringing a Friend
+### 3.2 Heather's Journey: Booking the Week and Bringing a Friend
 
 | **Stage** | **What They Do** | **What They Think / Feel** | **Pain Point** | **Our Response** |
 |---|---|---|---|---|
@@ -95,7 +95,7 @@ Each journey walks the persona through the sequence of moments they experience w
 | Attend | Shows up for class, possibly with a friend on a guest pass. | Expects front-desk staff to see the guest pass. | Guest passes get lost in paper or ad-hoc tracking. | Guest pass system design (BA-13) gives front desk a monthly view. |
 | Advocate | Leaves reviews; posts to social; recommends the gym. | Feels part of the community. | No visible testimonial platform to contribute to. | New website includes written and video testimonials from real members. |
 
-### 3.3 Maya's Journey — Teaching a Class End-to-End
+### 3.3 Maya's Journey: Teaching a Class End-to-End
 
 | **Stage** | **What They Do** | **What They Think / Feel** | **Pain Point** | **Our Response** |
 |---|---|---|---|---|
@@ -105,7 +105,7 @@ Each journey walks the persona through the sequence of moments they experience w
 | Log | Records attendance, delivery notes, substitutions. | Wants to finish the log in under two minutes. | Paper attendance sheets that get lost. | Delivery log page with one-hand mobile entry. |
 | Review | Reviews their week to plan the next one. | Wants to see their own classes, not everyone's. | Tools that show admin-level noise by default. | Instructor role filters the UI to the trainer's own data. |
 
-### 3.4 The Studio Manager's Journey — Running the Weekly Operations Review
+### 3.4 The Studio Manager's Journey: Running the Weekly Operations Review
 
 | **Stage** | **What They Do** | **What They Think / Feel** | **Pain Point** | **Our Response** |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@ Each journey walks the persona through the sequence of moments they experience w
 ## HOW THESE PERSONAS SHAPE THE ENGAGEMENT
 
 - The Class Management Tool prioritises mobile usability because Maya's journey happens on the studio floor, not at a desk.
-- The Tool's role-based access control model comes directly from the contrast between the Studio Manager's needs and Maya's needs — different people on the same screens.
+- The Tool's role-based access control model comes directly from the contrast between the Studio Manager's needs and Maya's needs: different people on the same screens.
 - The customer website's homepage is written for Sam first and Heather second; members can navigate quickly, but prospects need inclusive, beginner-friendly framing above the fold.
 - The referral and guest pass flows exist because Heather's journey explicitly includes bringing friends, and the current site gives her nothing to hand them.
 - The Class Management Tool's delivery log page is designed for one-handed mobile entry because Maya logs between rounds.

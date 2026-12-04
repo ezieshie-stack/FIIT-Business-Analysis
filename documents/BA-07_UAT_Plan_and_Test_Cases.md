@@ -2,9 +2,9 @@
 id: BA-07
 title: UAT Plan & Test Cases
 project: FIIT Co. Operational Transformation Initiative
-client: FIIT Co. Boxing & Fitness Studio — Leslieville, Toronto
+client: FIIT Co. Boxing & Fitness Studio, Leslieville, Toronto
 sponsor: Studio Manager, FIIT Co.
-prepared_by: David Ezieshi — Business Analyst
+prepared_by: David Ezieshi, Business Analyst
 version_date: v1.0 · April 14, 2026
 ---
 
@@ -18,11 +18,11 @@ The Business Analyst owns the plan end-to-end: test case authorship, participant
 
 UAT is scoped to validate that the delivered solution meets the documented business and functional requirements under realistic conditions. It is not a replacement for unit, integration, or regression testing performed during build; those are the developer's responsibility. UAT confirms that the tool is usable, correct, and aligned with the sponsor's operational reality.
 
-| **Dimension** | **Scope 1 — Website Sweep** | **Scope 2 — Class Management Tool** |
+| **Dimension** | **Scope 1: Website Sweep** | **Scope 2: Class Management Tool** |
 |---|---|---|
 | Test Type | Navigation health, content accuracy, link integrity, responsiveness. | Role-based functional UAT against FR catalogue, plus exploratory usability testing. |
 | Participants | BA solo walkthrough with sponsor review. | Sponsor (Admin), three instructor champions (Instructor), BA (facilitator). |
-| Environment | Live fiitco.squarespace.com production site. | fiit-ops-kappa.vercel.app — isolated UAT database seeded with non-identifying sample data. |
+| Environment | Live fiitco.squarespace.com production site. | fiit-ops-kappa.vercel.app: isolated UAT database seeded with non-identifying sample data. |
 | Duration | Two-day focused sweep in early April. | One-week rolling window starting April 14. |
 | Sign-off | BA memo plus thirteen recommendations accepted by sponsor. | Sponsor sign-off memo plus defect closure list. |
 
@@ -54,12 +54,12 @@ UAT is scoped to validate that the delivered solution meets the documented busin
 
 | **Severity** | **Definition** | **Target Resolution** |
 |---|---|---|
-| S1 — Critical | Blocks core flow; no workaround. Tool is unusable for the role. | Same day. |
-| S2 — High | Impairs a core flow with an awkward workaround. | Within 48 hours. |
-| S3 — Medium | Non-core flow broken or significant cosmetic issue on a core screen. | Before sign-off. |
-| S4 — Low | Cosmetic, typo, or minor annoyance with no functional impact. | Logged for Wave 3. |
+| S1: Critical | Blocks core flow; no workaround. Tool is unusable for the role. | Same day. |
+| S2: High | Impairs a core flow with an awkward workaround. | Within 48 hours. |
+| S3: Medium | Non-core flow broken or significant cosmetic issue on a core screen. | Before sign-off. |
+| S4: Low | Cosmetic, typo, or minor annoyance with no functional impact. | Logged for Wave 3. |
 
-## SCOPE 1 — WEBSITE SWEEP RESULTS
+## SCOPE 1: WEBSITE SWEEP RESULTS
 
 The Squarespace sweep closed with eighty-two percent navigation health, eight defects, and thirteen prioritised recommendations delivered to the sponsor. Highlights below.
 
@@ -74,7 +74,7 @@ The Squarespace sweep closed with eighty-two percent navigation health, eight de
 | W-07 | Accessibility | Hero image lacked alternative text; contrast ratio on CTA button failed WCAG AA. | S3 |
 | W-08 | Content | Trainer bio page listed a coach who no longer worked at the studio. | S2 |
 
-## SCOPE 2 — CLASS MANAGEMENT TOOL TEST CASES
+## SCOPE 2: CLASS MANAGEMENT TOOL TEST CASES
 
 Test cases are grouped by functional area and mapped to requirements in the RTM. Each case carries a role, preconditions, numbered steps, and explicit expected results.
 

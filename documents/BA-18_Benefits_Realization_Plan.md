@@ -2,9 +2,9 @@
 id: BA-18
 title: Benefits Realization Plan
 project: FIIT Co. Operational Transformation Initiative
-client: FIIT Co. Boxing & Fitness Studio — Leslieville, Toronto
+client: FIIT Co. Boxing & Fitness Studio, Leslieville, Toronto
 sponsor: Studio Manager, FIIT Co.
-prepared_by: David Ezieshi — Business Analyst
+prepared_by: David Ezieshi, Business Analyst
 version_date: v1.0 · April 14, 2026
 ---
 
@@ -16,11 +16,11 @@ The plan is a hand-off document. The BA is not present during realization; the s
 
 ## BENEFIT CATEGORIES
 
-- Operational efficiency — time saved on recurring tasks.
-- Data quality — accuracy, freshness, and single-source-of-truth gains.
-- Member experience — how FIIT Co. feels to members and prospects.
-- Team experience — how the tool feels to the instructor team.
-- Growth enablement — readiness for the second-location expansion.
+- Operational efficiency: time saved on recurring tasks.
+- Data quality: accuracy, freshness, and single-source-of-truth gains.
+- Member experience: how FIIT Co. feels to members and prospects.
+- Team experience: how the tool feels to the instructor team.
+- Growth enablement: readiness for the second-location expansion.
 
 ## BENEFIT REGISTER
 

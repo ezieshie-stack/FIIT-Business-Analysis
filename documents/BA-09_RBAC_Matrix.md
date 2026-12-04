@@ -2,9 +2,9 @@
 id: BA-09
 title: RBAC Matrix
 project: FIIT Co. Operational Transformation Initiative
-client: FIIT Co. Boxing & Fitness Studio — Leslieville, Toronto
+client: FIIT Co. Boxing & Fitness Studio, Leslieville, Toronto
 sponsor: Studio Manager, FIIT Co.
-prepared_by: David Ezieshi — Business Analyst
+prepared_by: David Ezieshi, Business Analyst
 version_date: v1.0 · April 14, 2026
 ---
 
@@ -14,7 +14,7 @@ Role-based access control is the boundary between 'operational tool' and 'compli
 
 ## ROLES
 
-The current rollout has two roles. A future third role — 'Member' — is anticipated for the customer-facing website but is out of scope for the Class Management Tool in this release.
+The current rollout has two roles. A future third role ('Member') is anticipated for the customer-facing website but is out of scope for the Class Management Tool in this release.
 
 | **Role** | **Code** | **Description** |
 |---|---|---|
@@ -48,8 +48,8 @@ Each cell in the matrix uses one of the following action codes. A blank cell mea
 | R | Read records. |
 | U | Update an existing record. |
 | D | Delete or archive a record. |
-| O | Owner-scoped — access limited to records the user owns. |
-| — | No access. |
+| O | Owner-scoped: access limited to records the user owns. |
+| n/a | No access. |
 
 ## PERMISSION MATRIX
 
@@ -57,21 +57,21 @@ Each row is a resource; each column is a role. Cells contain any combination of 
 
 | **Resource** | **Admin** | **Instructor** |
 |---|---|---|
-| Team — users & profiles | CRUD | R (self only, O) |
-| Roles & scopes | R | — |
+| Team: users & profiles | CRUD | R (self only, O) |
+| Roles & scopes | R | n/a |
 | Members | CRUD | R |
 | Memberships | CRUD | R |
-| Classes — all | CRUD | R |
-| Classes — own | CRUD | RU (O) |
+| Classes: all | CRUD | R |
+| Classes: own | CRUD | RU (O) |
 | Bookings | CRUD | R |
-| Attendance — all | CRUD | R |
-| Attendance — own classes | CRUD | CRU (O) |
+| Attendance: all | CRUD | R |
+| Attendance: own classes | CRUD | CRU (O) |
 | Exercise library | CRUD | R |
-| Lesson plans — all | CRUD | R |
-| Lesson plans — own | CRUD | CRUD (O) |
+| Lesson plans: all | CRUD | R |
+| Lesson plans: own | CRUD | CRUD (O) |
 | Announcements | CRUD | R |
-| Audit log | R | — |
-| Studio settings | CRUD | — |
+| Audit log | R | n/a |
+| Studio settings | CRUD | n/a |
 
 ## AUTHORISATION RULES
 

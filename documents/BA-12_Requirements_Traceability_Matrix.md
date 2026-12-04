@@ -2,9 +2,9 @@
 id: BA-12
 title: Requirements Traceability Matrix
 project: FIIT Co. Operational Transformation Initiative
-client: FIIT Co. Boxing & Fitness Studio — Leslieville, Toronto
+client: FIIT Co. Boxing & Fitness Studio, Leslieville, Toronto
 sponsor: Studio Manager, FIIT Co.
-prepared_by: David Ezieshi — Business Analyst
+prepared_by: David Ezieshi, Business Analyst
 version_date: v1.0 · April 14, 2026
 ---
 
@@ -40,7 +40,7 @@ High-level business requirements map to one or more user stories and typically s
 | BR-07 | Refer-a-friend program with tracked rewards. | Studio Manager | US-110, US-111 | TC-web-pending | In Build |
 | BR-08 | Monthly guest-pass program with front-desk verification. | Studio Manager | US-120, US-121 | TC-web-pending | In Build |
 
-## FUNCTIONAL REQUIREMENTS TRACEABILITY — CLASS MANAGEMENT TOOL
+## FUNCTIONAL REQUIREMENTS TRACEABILITY: CLASS MANAGEMENT TOOL
 
 | **Req ID** | **Summary** | **Story** | **Test Case** | **Status** |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ High-level business requirements map to one or more user stories and typically s
 | FR-09 | Exercise library CRUD with archive. | US-030 | TC-030, TC-032 | In UAT |
 | FR-10 | Lesson plan builder linked to class. | US-031 | TC-031 | In UAT |
 
-## FUNCTIONAL REQUIREMENTS TRACEABILITY — CUSTOMER WEBSITE
+## FUNCTIONAL REQUIREMENTS TRACEABILITY: CUSTOMER WEBSITE
 
 | **Req ID** | **Summary** | **Story** | **Test Case** | **Status** |
 |---|---|---|---|---|
@@ -86,7 +86,7 @@ High-level business requirements map to one or more user stories and typically s
 
 ## GAPS & DEFERRALS
 
-Every requirement not yet in UAT is either 'In Build' — expected to land before sign-off — or explicitly deferred with a change note. There are currently no silent gaps. The two items in 'Pending' status (NFR-04 accessibility audit and NFR-09 retention policy) are assigned to Wave 3 of the portfolio delivery.
+Every requirement not yet in UAT is either 'In Build' (expected to land before sign-off) or explicitly deferred with a change note. There are currently no silent gaps. The two items in 'Pending' status (NFR-04 accessibility audit and NFR-09 retention policy) are assigned to Wave 3 of the portfolio delivery.
 
 ## CHANGE CONTROL
 

@@ -1,10 +1,10 @@
 ---
 id: BA-11
-title: Process Maps — As-Is & To-Be
+title: Process Maps, As-Is & To-Be
 project: FIIT Co. Operational Transformation Initiative
-client: FIIT Co. Boxing & Fitness Studio — Leslieville, Toronto
+client: FIIT Co. Boxing & Fitness Studio, Leslieville, Toronto
 sponsor: Studio Manager, FIIT Co.
-prepared_by: David Ezieshi — Business Analyst
+prepared_by: David Ezieshi, Business Analyst
 version_date: v1.0 · April 14, 2026
 ---
 
@@ -16,7 +16,7 @@ Each process is documented as a step-by-step swimlane. The left column is the st
 
 The five processes covered here are: (P1) class scheduling, (P2) attendance and check-in, (P3) lesson plan preparation, (P4) new member onboarding, and (P5) monthly operations review.
 
-## P1 — CLASS SCHEDULING
+## P1: CLASS SCHEDULING
 
 ### 2.1 Current State (As-Is)
 
@@ -45,7 +45,7 @@ Pain points: Two systems of record (spreadsheet and MindBody) drift out of sync 
 
 Benefits: One source of truth, zero manual re-entry, conflict prevention at the moment of save, and the Studio Manager's weekly scheduling time drops from ninety minutes to under twenty.
 
-## P2 — ATTENDANCE & CHECK-IN
+## P2: ATTENDANCE & CHECK-IN
 
 ### 3.1 Current State (As-Is)
 
@@ -72,7 +72,7 @@ Pain points: Data entry happens twice; handwriting is illegible on roughly one s
 
 Benefits: No double entry, no paper, no month-end reconciliation. Attendance flows directly from the instructor's phone into the admin dashboard in real time.
 
-## P3 — LESSON PLAN PREPARATION
+## P3: LESSON PLAN PREPARATION
 
 ### 4.1 Current State (As-Is)
 
@@ -97,7 +97,7 @@ Pain points: Every instructor reinvents plans individually; there is no shared l
 
 Benefits: Consistent pedagogy across the team, visible quality assurance for the Studio Manager and the Owner, reduced instructor prep time, and a training corpus that grows instead of leaving with each instructor.
 
-## P4 — NEW MEMBER ONBOARDING
+## P4: NEW MEMBER ONBOARDING
 
 ### 5.1 Current State (As-Is)
 
@@ -125,7 +125,7 @@ Pain points: Booking requires account creation before the prospect has even met 
 
 Benefits: The first touchpoint becomes recognisable. The front desk and the instructor both know who is new, and the Studio Manager has a follow-up surface built in.
 
-## P5 — MONTHLY OPERATIONS REVIEW
+## P5: MONTHLY OPERATIONS REVIEW
 
 ### 6.1 Current State (As-Is)
 
@@ -163,7 +163,7 @@ Benefits: Decisions become weekly instead of monthly. The half-day reconciliatio
 
 ## CHANGE CONTROL
 
-Process maps are living artefacts. Any material change to an operational process — new role, new system, new step, or a step removed — is logged by the BA with a date and a short rationale, and the affected map is re-drawn in the next document version.
+Process maps are living artefacts. Any material change to an operational process (new role, new system, new step, or a step removed) is logged by the BA with a date and a short rationale, and the affected map is re-drawn in the next document version.
 
 ---
 

@@ -2,9 +2,9 @@
 id: BA-17
 title: Lessons Learned
 project: FIIT Co. Operational Transformation Initiative
-client: FIIT Co. Boxing & Fitness Studio — Leslieville, Toronto
+client: FIIT Co. Boxing & Fitness Studio, Leslieville, Toronto
 sponsor: Studio Manager, FIIT Co.
-prepared_by: David Ezieshi — Business Analyst
+prepared_by: David Ezieshi, Business Analyst
 version_date: v1.0 · April 14, 2026
 ---
 
@@ -27,17 +27,17 @@ A lessons-learned document is only useful if it is honest. This one is written i
 | **Theme** | **Observation** |
 |---|---|
 | Stakeholder bandwidth | A two-person sponsor team running a growing gym was the single hardest constraint. Every interaction had to earn its time. |
-| Tool-to-tool drift | Squarespace plus MindBody plus spreadsheets plus chat threads created exactly the kind of fragmentation the engagement was supposed to fix — but navigating it during discovery was time-consuming. |
-| Edge-case environments | An intermittent Microsoft Teams connectivity issue on the sponsor's Mac cost a working session; a stale Vercel edge cache cost a day of access. Neither was a deep bug — both were the kind of plumbing issue BAs typically do not own. |
+| Tool-to-tool drift | Squarespace plus MindBody plus spreadsheets plus chat threads created exactly the kind of fragmentation the engagement was supposed to fix, but navigating it during discovery was time-consuming. |
+| Edge-case environments | An intermittent Microsoft Teams connectivity issue on the sponsor's Mac cost a working session; a stale Vercel edge cache cost a day of access. Neither was a deep bug: both were the kind of plumbing issue BAs typically do not own. |
 | Balancing portfolio polish with reality | There is a temptation in a co-op engagement to over-produce artefacts for recruiters. I had to keep asking whether each document was genuinely useful to the sponsor, not just impressive-looking. |
 
 ## WHAT SURPRISED ME
 
 - How much weight a short written summary carries after a verbal decision. A two-sentence follow-up email changed the tone of the engagement.
 - How fast a well-scoped tool can ship when discovery and build run in parallel rather than in a waterfall.
-- How often the answer to 'what should we build?' was 'less than you think' — and how often the sponsor was relieved to hear it.
+- How often the answer to 'what should we build?' was 'less than you think', and how often the sponsor was relieved to hear it.
 - How much a single clean cover page and header/footer across artefacts changed the way the sponsor treated the documents.
-- How much of the BA's job is translation — between instructors and admin, between sponsor and developer, between client reality and academic expectations.
+- How much of the BA's job is translation: between instructors and admin, between sponsor and developer, between client reality and academic expectations.
 
 ## WHAT I'D DO DIFFERENTLY
 
@@ -51,16 +51,16 @@ A lessons-learned document is only useful if it is honest. This one is written i
 
 ## WHAT I'M TAKING FORWARD
 
-- The brand kit — one module that drives every document's look — is going into every future engagement I run.
+- The brand kit (one module that drives every document's look) is going into every future engagement I run.
 - The wave-based delivery (Foundations, Evidence, Closure) maps well to how stakeholders actually want to consume documentation.
 - The RAID log as a standing document, not an appendix.
-- The written decision memo inside 24 hours — no exceptions.
+- The written decision memo inside 24 hours, no exceptions.
 - A single 'executive summary' one-pager that is always up to date. It is the single most re-usable artefact in the set.
 - Writing every artefact so that a reader with no prior context can still act on it. If it needs a verbal explanation, it needs a rewrite.
 
 ## WHAT I'D TELL A NEW BA JOINING THIS PROJECT
 
-Start with the Studio Manager's calendar. Everything else — the stakeholders, the tools, the scope boundaries — flows from the reality that the sponsor is a gym manager who also teaches classes. Keep every meeting short, confirm everything in writing, and measure your success by how little you forced her to re-read. The gym is not a software company. The software has to earn its place inside the gym.
+Start with the Studio Manager's calendar. Everything else (the stakeholders, the tools, the scope boundaries) flows from the reality that the sponsor is a gym manager who also teaches classes. Keep every meeting short, confirm everything in writing, and measure your success by how little you forced her to re-read. The gym is not a software company. The software has to earn its place inside the gym.
 
 ## CLOSING REFLECTION
 
